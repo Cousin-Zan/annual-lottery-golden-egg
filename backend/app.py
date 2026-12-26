@@ -2,7 +2,7 @@
 """
 年会抽奖 · 后端 API
 Python Flask + 本地 SQLite (lottery.db)，无需安装数据库服务。
-启动: python3 backend/app.py  -> http://127.0.0.1:8000
+启动: python3 backend/app.py  -> http://127.0.0.1:8001
 
 user_list 表结构：work_no(工号) / name(姓名) / dept(部门) / is_won(是否中奖)
 """
@@ -675,6 +675,6 @@ def assets(filename):
 
 
 if __name__ == "__main__":
-    print("年会抽奖后端已启动: http://127.0.0.1:8000")
+    print("年会抽奖后端已启动: http://127.0.0.1:8001")
     print("SQLite 数据库: " + DB_PATH)
-    app.run(host="127.0.0.1", port=8000, debug=False, threaded=True)
+    app.run(host="127.0.0.1", port=8001, debug=False, threaded=True)

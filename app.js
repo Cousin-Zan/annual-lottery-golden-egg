@@ -1,12 +1,12 @@
 /* ===========================================================
    年会抽奖 · 砸金蛋（前后端分离）
    前端：本文件负责交互与渲染
-   后端：Python Flask  ->  http://127.0.0.1:8000
+   后端：Python Flask  ->  http://127.0.0.1:8001
    数据库：本地 SQLite  lottery.db（user_list / winner_list / lottery_state）
    =========================================================== */
 
 const $ = (id) => document.getElementById(id);
-const API_BASE = new URLSearchParams(location.search).get('api') || 'http://127.0.0.1:8000';
+const API_BASE = new URLSearchParams(location.search).get('api') || '';
 let participants = [];   // 当前轮抽中的人（按蛋序号）
 let winners = [];
 let awards = [];
