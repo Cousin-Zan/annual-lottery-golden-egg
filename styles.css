@@ -415,8 +415,9 @@ input, textarea, .modal-card, .modal-card button { cursor: auto; }
 .winner-award {
   display: inline-block; margin-right: 5px; padding: 0 5px; border-radius: 999px;
   background: rgba(255, 205, 95, .16); border: 1px solid rgba(255, 220, 150, .35);
-  color: #ffd977; font-size: clamp(8px, .92vh, 12px);
+  color: #ffd977; font-size: clamp(8px, .92vh, 12px); white-space: nowrap;
 }
+.winner-egg-no { white-space: nowrap; }
 .winner-award.wa-red    { background: rgba(255, 107, 107, .17); border-color: rgba(255, 125, 125, .42); color: #ff9e9e; }
 .winner-award.wa-gold   { background: rgba(255, 205, 95, .16);  border-color: rgba(255, 220, 150, .35); color: #ffd977; }
 .winner-award.wa-teal   { background: rgba(110, 224, 190, .14); border-color: rgba(125, 230, 200, .38); color: #86e6c8; }
