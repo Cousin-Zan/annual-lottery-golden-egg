@@ -5,6 +5,9 @@ lottery.db-*
 中奖名单.csv
 抽奖日志.log
 截图备份/
+抽奖截图/
+奖品图/
+.workbuddy/
 
 # Python
 __pycache__/
