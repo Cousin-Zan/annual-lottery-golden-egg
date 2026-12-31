@@ -251,7 +251,6 @@ function renderWinners(newTicket = null) {
     li.innerHTML = `
       <div class="winner-ticket-badge">${escapeHtml(pad(w.ticket))}</div>
       <div class="winner-info">
-        <div class="winner-name">幸运号码 ${escapeHtml(fmtTicket(w.ticket))}</div>
         <div class="winner-meta">${w.award ? `<span class="winner-award ${colorMap.get(w.award) || ''}">${escapeHtml(w.award)}</span>` : ''}第 ${w.round} 轮 · 第 ${w.egg} 号金蛋</div>
       </div>
       <div class="winner-time">${fmtTime(w.wonAt)}</div>`;
