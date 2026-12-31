@@ -410,8 +410,8 @@ input, textarea, .modal-card, .modal-card button { cursor: auto; }
   filter: drop-shadow(0 3px 6px rgba(45, 2, 7, .32));
 }
 .winner-info { min-width: 0; flex: 1; }
-.winner-meta { font-size: clamp(10px, 1.2vh, 16px); color: rgba(255, 232, 195, .72); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.winner-time { font-size: clamp(8px, .92vh, 12px); color: rgba(255, 232, 195, .42); white-space: nowrap; align-self: flex-start; }
+.winner-meta { font-size: clamp(10px, 1.2vh, 16px); color: rgba(255, 232, 195, .72); line-height: 1.35; }
+.winner-time { margin-top: 2px; font-size: clamp(8px, .92vh, 12px); color: rgba(255, 232, 195, .42); white-space: nowrap; }
 .winner-award {
   display: inline-block; margin-right: 5px; padding: 0 5px; border-radius: 999px;
   background: rgba(255, 205, 95, .16); border: 1px solid rgba(255, 220, 150, .35);
